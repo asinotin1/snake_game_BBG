@@ -1,0 +1,1 @@
+cmd_/home/luan/application_linux/snake_game/ili9341_driver/ili9341_driver.mod := { echo  /home/luan/application_linux/snake_game/ili9341_driver/ili9341_driver.o;  echo; } > /home/luan/application_linux/snake_game/ili9341_driver/ili9341_driver.mod

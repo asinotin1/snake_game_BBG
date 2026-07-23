@@ -1,0 +1,1 @@
+cmd_/home/luan/application_linux/snake_game/button_driver/button_driver.mod := { echo  /home/luan/application_linux/snake_game/button_driver/button_driver.o;  echo; } > /home/luan/application_linux/snake_game/button_driver/button_driver.mod

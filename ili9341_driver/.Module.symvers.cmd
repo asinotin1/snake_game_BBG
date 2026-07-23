@@ -1,0 +1,1 @@
+cmd_/home/luan/application_linux/snake_game/ili9341_driver/Module.symvers := sed 's/ko$$/o/' /home/luan/application_linux/snake_game/ili9341_driver/modules.order | scripts/mod/modpost -m    -o /home/luan/application_linux/snake_game/ili9341_driver/Module.symvers -e    -T -

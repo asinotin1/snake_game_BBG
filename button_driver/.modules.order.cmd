@@ -1,0 +1,1 @@
+cmd_/home/luan/application_linux/snake_game/button_driver/modules.order := {   echo /home/luan/application_linux/snake_game/button_driver/button_driver.ko; :; } | awk '!x[$$0]++' - > /home/luan/application_linux/snake_game/button_driver/modules.order
